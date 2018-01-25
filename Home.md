@@ -1,8 +1,10 @@
-# 【Phải Đọc】Nên <a href="https://nltbeauty.com/tay-te-bao-chet-xong-hoi/">XÔNG HƠI HAY TẨY TẾ BÀO CHẾT TRƯỚC?</a> – Bạn Đã Thực Hiện Đúng Quy Trình ?
+# 【Phải Đọc】Nên <a href="https://github.com/nhockpoobi/tay-te-bao-chet-xong-hoi-mat/wiki">XÔNG HƠI HAY TẨY TẾ BÀO CHẾT TRƯỚC?</a> – Bạn Đã Thực Hiện Đúng Quy Trình ?
 
 <img width="748" height="609" src="https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?fit=748%2C609&amp;ssl=1" data-src="https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?fit=748%2C609&amp;ssl=1" class="attachment-large size-large wp-post-image lazy-load-active" alt="" srcset="https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?w=748&amp;ssl=1 748w, https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?resize=300%2C244&amp;ssl=1 300w" data-srcset="https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?w=748&amp;ssl=1 748w, https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?resize=300%2C244&amp;ssl=1 300w" sizes="(max-width: 748px) 100vw, 748px" data-attachment-id="3242" data-permalink="https://nltbeauty.com/tay-te-bao-chet-xong-hoi-mat/tay-te-bao-chet-xong-hoi-2/#main" data-orig-file="https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?fit=748%2C609&amp;ssl=1" data-orig-size="748,609" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="tay-te-bao-chet-xong-hoi" data-image-description="" data-medium-file="https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?fit=300%2C244&amp;ssl=1" data-large-file="https://i0.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay-te-bao-chet-xong-hoi.png?fit=748%2C609&amp;ssl=1">
 
 Chăm sóc cho da hàng ngày là công việc rất quan trọng, theo các chuyên gia da liễu, chăm sóc da không đúng cách có thể gây ra những tác dụng ngược, khiến da bị lão hóa nhanh hơn. Chính vì vậy, rất nhiều chị em còn băn khoăn không biết nên xông hơi hay tẩy tế bào chết trước?
+
+## XEM ĐẦY ĐỦ: Nên <a href="https://nltbeauty.com/tay-te-bao-chet-xong-hoi-mat/">XÔNG HƠI HAY TẨY TẾ BÀO CHẾT TRƯỚC?</a> 
 
 ## Nên xông hơi hay tẩy tế bào chết trước?
 Xông hơi là phương pháp làm sạch sâu cho da và chăm sóc da vô cùng hiệu quả. Không chỉ có khả năng mang lại cảm giác thư thái cho người sử dụng mà xông hơi còn giúp làm chậm quá trình lão hóa, giảm nếp nhăn và ngăn ngừa mụn cực kì tốt. Trong khi đó, tẩy tế bào chết giúp loại bỏ các tế bào bị tổn hại và xấu xí, trả lại cho bạn làn da tươi sáng tự nhiên.
@@ -19,4 +21,4 @@ Nếu không chắc chắn mình có thể tự chăm sóc tốt cho làn da nga
 
 ### Xem Thêm: Tác Hại Của Việc <a href="https://www.linkedin.com/pulse/tay-te-bao-chet-qua-nhieu-manh-hau-tran-cong/"><span style="color: #ed1c24;">Tẩy Tế Bào Chết Quá Nhiều Hoặc Quá Mạnh</span></a>
 
-**Link bài viết gốc:** https://github.com/nhockpoobi/tay-te-bao-chet-xong-hoi-mat/wiki
+
