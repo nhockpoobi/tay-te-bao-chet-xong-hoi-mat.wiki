@@ -19,6 +19,6 @@ Sau khi kết thúc công đoạn tẩy tế bào chết, bạn hãy đắp mặ
 
 Nếu không chắc chắn mình có thể tự chăm sóc tốt cho làn da ngay tại nhà thì hãy đến các spa chuyên nghiệp để được các chuyên viên thực hiện một cách tốt nhất. Tại các spa hiện nay, có các loại máy móc xông hơi vô cùng hiện đại, các loại kem tẩy tế bào chết được chiết xuất hoàn toàn từ thiên nhiên sẽ không gây kích ứng da. Đặc biệt, chuyên viên – những người giàu kinh nghiệm sẽ mang lại cho bạn những kiến thức giúp bạn chăm sóc da một cách hiệu quả hơn.
 
-### Xem Thêm: Tác Hại Của Việc <a href="https://www.linkedin.com/pulse/tay-te-bao-chet-qua-nhieu-manh-hau-tran-cong/"><span style="color: #ed1c24;">Tẩy Tế Bào Chết Quá Nhiều Hoặc Quá Mạnh</span></a>
+### Xem Thêm: Tác Hại Của Việc <a href="https://www.linkedin.com/pulse/tay-te-bao-chet-qua-nhieu-manh-hau-tran-cong/"><span style="color: #ed1c24;">TẨY TẾ BÀO CHẾT QUÁ NHIỀU HOẶC QUÁ MẠNH</span></a>
 
 
